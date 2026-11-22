@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SV9AFY294W.com.freddy44.keepsake"],
+        "components": [
+          { "/": "/dayform-site/keepsake/r", "comment": "Keepsake invitation link; the code is after #" },
+          { "/": "/dayform-site/keepsake/r/*", "comment": "Keepsake invitation link; the code is after #" }
+        ]
+      },
+      {
+        "appIDs": ["SV9AFY294W.com.frederickajay.dayform"],
+        "components": [
+          { "/": "/dayform-site/r", "comment": "Dayform invitation link; the code is after #" },
+          { "/": "/dayform-site/r/*", "comment": "Dayform invitation link; the code is after #" }
+        ]
+      }
+    ]
+  }
+}
