@@ -2,17 +2,41 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["SV9AFY294W.com.freddy44.keepsake"],
+        "appIDs": [
+          "SV9AFY294W.com.freddy44.keepsake"
+        ],
         "components": [
-          { "/": "/dayform-site/keepsake/r", "comment": "Keepsake invitation link; the code is after #" },
-          { "/": "/dayform-site/keepsake/r/*", "comment": "Keepsake invitation link; the code is after #" }
+          {
+            "/": "/dayform-site/keepsake/r",
+            "comment": "Keepsake invitation link; the code is after #"
+          },
+          {
+            "/": "/dayform-site/keepsake/r/*",
+            "comment": "Keepsake invitation link; the code is after #"
+          }
         ]
       },
       {
-        "appIDs": ["SV9AFY294W.com.frederickajay.dayform"],
+        "appIDs": [
+          "SV9AFY294W.com.frederickajay.dayform"
+        ],
         "components": [
-          { "/": "/dayform-site/r", "comment": "Dayform invitation link; the code is after #" },
-          { "/": "/dayform-site/r/*", "comment": "Dayform invitation link; the code is after #" }
+          {
+            "/": "/dayform-site/r",
+            "comment": "Dayform invitation link; the code is after #"
+          },
+          {
+            "/": "/dayform-site/r/*",
+            "comment": "Dayform invitation link; the code is after #"
+          },
+          {
+            "/": "/dayform-site/g",
+            "comment": "Dayform gift link; the token, names and note are after #"
+          },
+          {
+            "/": "/dayform-site/g/*",
+            "comment": "Dayform gift link; the token, names and note are after #"
+          }
         ]
       }
     ]
